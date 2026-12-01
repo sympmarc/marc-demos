@@ -1,0 +1,7 @@
+# Do not commit generated topic archives or private data
+*_Knowledge_Export_*.zip
+*_Portable_Knowledge_*.md
+.env
+*.pfx
+*.pem
+*.key
