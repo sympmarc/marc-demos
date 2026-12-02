@@ -2,7 +2,7 @@
 
 Export available Microsoft 365 Copilot interactions through Microsoft Graph and reconstruct readable Markdown session files with one PowerShell script.
 
-This project accompanies [The AI Knowledge Portability Problem](https://sympmarc.com/). It helps preserve conversation evidence for searching, archiving, and reuse. **It does not guarantee complete historical conversation coverage or recreate native Copilot chats elsewhere.**
+This project accompanies [The AI Knowledge Portability Problem](https://sympmarc.com/2026/11/29/the-ai-knowledge-portability-problem-introduction/). It helps preserve conversation evidence for searching, archiving, and reuse. **It does not guarantee complete historical conversation coverage or recreate native Copilot chats elsewhere.**
 
 ## What it does
 
