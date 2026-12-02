@@ -99,7 +99,7 @@ Start with a bounded live test:
 
 ```powershell
 ./Export-CopilotKnowledge.ps1 `
-    -OutputRoot 'C:\CopilotExports\Test' `
+    -OutputRoot 'C:/CopilotExports/Test' `
     -MaxPages 2
 ```
 
@@ -107,7 +107,7 @@ A warning that pagination is unfinished is expected. For a full export, use a **
 
 ```powershell
 ./Export-CopilotKnowledge.ps1 `
-    -OutputRoot 'C:\CopilotExports\FullExport'
+    -OutputRoot 'C:/CopilotExports/FullExport'
 ```
 
 ### Resume an interrupted download
@@ -118,8 +118,8 @@ Run the same command with the same destination and user identity, then choose **
 
 ```powershell
 ./Export-CopilotKnowledge.ps1 `
-    -SourceFolder 'C:\CopilotExports\PreviousExport\Raw' `
-    -OutputRoot 'C:\CopilotExports\Reconstructed'
+    -SourceFolder 'C:/CopilotExports/PreviousExport/Raw' `
+    -OutputRoot 'C:/CopilotExports/Reconstructed'
 ```
 
 This makes no Graph calls. Use a fresh output directory; `-Force` in `-SourceFolder` mode deliberately replaces previously generated derivatives.
